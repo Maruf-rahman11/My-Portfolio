@@ -35,7 +35,7 @@ const Hero = () => {
         <p className="flex items-center mb-2 gap-2"><FaEnvelope /> Mail : mrsohan34@gmail.com</p>
         <p className="flex items-center gap-2"><BsTelephone/> Number : +8801968667911 </p>
      <a 
-      href="https://drive.google.com/uc?export=download&id=1Yutq9WpJp3z6ghqVvlfKpPL4QfG9yOil"     
+      href="https://drive.google.com/uc?export=download&id=1afbwsf2xOXBmeCchIh0A3O2hUDfxEZ_p"     
       download='SOHAN_RESUME.pdf'                 
       className="btn w-[200px] mt-10 btn-primary gap-2 flex items-center"
     >

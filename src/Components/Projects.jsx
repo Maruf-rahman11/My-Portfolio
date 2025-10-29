@@ -5,13 +5,13 @@ const Projects = () => {
     const projects = [
       {
         name: "StudyNest",
-        desc: "A digital blood donation platform with real-time donor tracking.",
+        desc: "A  Digital Course Providing Platform.",
         thumb: 'https://i.ibb.co.com/hFspBN3X/live-1.jpg',
         link: "https://studynest-web.web.app/",
       },
       {
         name: "ThreadHub",
-        desc: "E-commerce app with wholesale pricing and Stripe payments.",
+        desc: "Platform for posting views and opinions.",
         thumb: 'https://i.ibb.co.com/RpVft5KB/live-2.jpg',
         link: "https://threadhub-web.web.app/",
       },
